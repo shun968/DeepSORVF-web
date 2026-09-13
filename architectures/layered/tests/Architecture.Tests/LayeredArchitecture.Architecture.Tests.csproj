@@ -18,6 +18,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\Domain\LayeredArchitecture.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Infrastructure\LayeredArchitecture.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
